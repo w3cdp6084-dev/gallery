@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interface Craft: a working library for those committed to designing with uncommon care.</title>
+  <meta name="description" content="A working library for those committed to designing with uncommon care. Created by Josh Puckett.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <a href="#" class="logo">
+        <span class="logo-text">Interface Craft</span>
+      </a>
+      <nav class="nav">
+        <a href="#collections" class="nav-link">Collections</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#pricing" class="nav-link">Pricing</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+      </nav>
+      <a href="#pricing" class="btn btn-primary">Join Now</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <h1 class="hero-title">
+          A working library for those committed to designing with <em>uncommon care</em>.
+        </h1>
+        <p class="hero-subtitle">
+          Software is rapidly getting easier to make. Most of what gets made will probably be fine—functional, but forgettable, made quickly without much thought. This is for people who want to make something else.
+        </p>
+        <div class="hero-cta">
+          <a href="#pricing" class="btn btn-primary btn-large">Become a Founding Member</a>
+          <p class="hero-price">$129 one-time payment · Lifetime access</p>
+        </div>
+      </div>
+
+      <!-- Interactive Hero Cards -->
+      <div class="hero-cards">
+        <div class="hero-card" data-tilt>
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25"/>
+            </svg>
+          </div>
+          <h3 class="card-title">Articles</h3>
+          <p class="card-desc">Deep dives into interface design principles and techniques</p>
+        </div>
+
+        <div class="hero-card" data-tilt>
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M5.25 5.653c0-.856.917-1.398 1.667-.986l11.54 6.348a1.125 1.125 0 010 1.971l-11.54 6.347a1.125 1.125 0 01-1.667-.985V5.653z"/>
+            </svg>
+          </div>
+          <h3 class="card-title">Videos</h3>
+          <p class="card-desc">Watch design concepts come to life through demonstrations</p>
+        </div>
+
+        <div class="hero-card" data-tilt>
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M17.25 6.75L22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3l-4.5 16.5"/>
+            </svg>
+          </div>
+          <h3 class="card-title">Playgrounds</h3>
+          <p class="card-desc">Interactive examples to experiment and learn hands-on</p>
+        </div>
+
+        <div class="hero-card" data-tilt>
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M2.25 15.75l5.159-5.159a2.25 2.25 0 013.182 0l5.159 5.159m-1.5-1.5l1.409-1.409a2.25 2.25 0 013.182 0l2.909 2.909m-18 3.75h16.5a1.5 1.5 0 001.5-1.5V6a1.5 1.5 0 00-1.5-1.5H3.75A1.5 1.5 0 002.25 6v12a1.5 1.5 0 001.5 1.5zm10.5-11.25h.008v.008h-.008V8.25zm.375 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z"/>
+            </svg>
+          </div>
+          <h3 class="card-title">Examples</h3>
+          <p class="card-desc">Real-world case studies and design breakdowns</p>
+        </div>
+
+        <div class="hero-card" data-tilt>
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M13.19 8.688a4.5 4.5 0 011.242 7.244l-4.5 4.5a4.5 4.5 0 01-6.364-6.364l1.757-1.757m13.35-.622l1.757-1.757a4.5 4.5 0 00-6.364-6.364l-4.5 4.5a4.5 4.5 0 001.242 7.244"/>
+            </svg>
+          </div>
+          <h3 class="card-title">References</h3>
+          <p class="card-desc">Curated resources for further study and inspiration</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Philosophy Section -->
+  <section class="philosophy">
+    <div class="container">
+      <div class="philosophy-content">
+        <h2 class="section-title">For those who care about craft</h2>
+        <div class="philosophy-grid">
+          <div class="philosophy-item">
+            <p class="philosophy-text">
+              Products that are <strong>loved</strong>.
+            </p>
+          </div>
+          <div class="philosophy-item">
+            <p class="philosophy-text">
+              Interfaces that feel <strong>timeless</strong>.
+            </p>
+          </div>
+          <div class="philosophy-item">
+            <p class="philosophy-text">
+              Experiences that <strong>welcome users</strong> and anticipate their needs.
+            </p>
+          </div>
+          <div class="philosophy-item">
+            <p class="philosophy-text">
+              Software that feels <strong>right</strong>—like it was made by someone who took the time to apply an almost unreasonable level of consideration.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-content">
+        <div class="about-image">
+          <div class="about-image-placeholder">
+            <span>JP</span>
+          </div>
+        </div>
+        <div class="about-text">
+          <h2 class="section-title">Created by Josh Puckett</h2>
+          <p class="about-bio">
+            I've spent nearly two decades designing products like <strong>Wealthfront</strong> and <strong>Dropbox</strong>, and helping dozens of early-stage founders create theirs.
+          </p>
+          <p class="about-bio">
+            I've apprenticed hundreds of designers who are now working at companies like Apple, Browserbase, Cardless, and many other fast-growing startups. Over my career, I've learned and discovered much about the art and science of designing exceptional products.
+          </p>
+          <p class="about-bio">
+            Interface Craft is a space where I share what I continue to create and learn.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Collections Section -->
+  <section class="collections" id="collections">
+    <div class="container">
+      <div class="collections-header">
+        <h2 class="section-title">Five Collections at Launch</h2>
+        <p class="section-subtitle">
+          Articles, videos, interactive playgrounds, examples, and a curated set of references for further study. More collections will come.
+        </p>
+      </div>
+      <div class="collections-grid">
+        <article class="collection-card">
+          <div class="collection-number">01</div>
+          <h3 class="collection-title">Foundations</h3>
+          <p class="collection-desc">
+            The fundamental principles that underpin all great interface design. Visual hierarchy, spacing, and the basics done well.
+          </p>
+        </article>
+
+        <article class="collection-card">
+          <div class="collection-number">02</div>
+          <h3 class="collection-title">Typography</h3>
+          <p class="collection-desc">
+            How to choose, pair, and apply type in interfaces. From readability to personality.
+          </p>
+        </article>
+
+        <article class="collection-card">
+          <div class="collection-number">03</div>
+          <h3 class="collection-title">Color & Light</h3>
+          <p class="collection-desc">
+            Building cohesive color systems, understanding contrast, and creating visual depth.
+          </p>
+        </article>
+
+        <article class="collection-card">
+          <div class="collection-number">04</div>
+          <h3 class="collection-title">Motion & Interaction</h3>
+          <p class="collection-desc">
+            Bringing interfaces to life with purposeful animation and responsive feedback.
+          </p>
+        </article>
+
+        <article class="collection-card">
+          <div class="collection-number">05</div>
+          <h3 class="collection-title">Details & Polish</h3>
+          <p class="collection-desc">
+            The finishing touches that separate good from great. Micro-interactions, states, and edge cases.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Audience Section -->
+  <section class="audience">
+    <div class="container">
+      <h2 class="section-title">Who is this for?</h2>
+      <div class="audience-grid">
+        <div class="audience-card">
+          <h3 class="audience-role">Designers</h3>
+          <p class="audience-desc">
+            Elevate your craft with deep knowledge of interface design principles and techniques.
+          </p>
+        </div>
+        <div class="audience-card">
+          <h3 class="audience-role">Engineers</h3>
+          <p class="audience-desc">
+            Build with design intuition. Understand why interfaces work, not just how to implement them.
+          </p>
+        </div>
+        <div class="audience-card">
+          <h3 class="audience-role">Founders</h3>
+          <p class="audience-desc">
+            Make product decisions with confidence. Recognize quality and guide your team to achieve it.
+          </p>
+        </div>
+      </div>
+      <p class="audience-note">
+        The library is designed to be valuable at any stage of your career. If you care about craft, you'll find something here.
+      </p>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="pricing-card">
+        <div class="pricing-badge">Founding Member</div>
+        <div class="pricing-amount">
+          <span class="pricing-currency">$</span>
+          <span class="pricing-value">129</span>
+        </div>
+        <p class="pricing-term">One-time payment · Lifetime access</p>
+        <ul class="pricing-features">
+          <li>
+            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 13l4 4L19 7"/>
+            </svg>
+            Access to all five launch collections
+          </li>
+          <li>
+            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 13l4 4L19 7"/>
+            </svg>
+            Everything added after you join
+          </li>
+          <li>
+            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 13l4 4L19 7"/>
+            </svg>
+            Articles, videos, playgrounds & examples
+          </li>
+          <li>
+            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 13l4 4L19 7"/>
+            </svg>
+            Curated references for further study
+          </li>
+        </ul>
+        <a href="#" class="btn btn-primary btn-large btn-full">Become a Founding Member</a>
+        <p class="pricing-note">
+          Membership will increase to <strong>$249</strong> once the library opens.
+        </p>
+        <p class="pricing-regional">
+          Regional pricing available and applied automatically.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonial Section -->
+  <section class="testimonial">
+    <div class="container">
+      <blockquote class="testimonial-quote">
+        <p>"This library will be foundational for anyone who aims to build with meticulous care and refinement. Learning from Josh over the years has elevated my approach to designing software. It's made the work more thoughtful and more fun too."</p>
+        <footer class="testimonial-author">
+          <cite>— Liam Matteson</cite>
+        </footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary class="faq-question">What exactly will I get?</summary>
+          <div class="faq-answer">
+            <p>At launch, you'll have access to five collections containing articles, videos, interactive playgrounds, examples, and a curated set of references for further study. More collections will be added over time, and you'll have access to everything as a founding member.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-question">Do I need to know how to code?</summary>
+          <div class="faq-answer">
+            <p>While some content touches on technical implementation (largely using AI assistance), much of it is agnostic of a specific implementation method such as Figma or Code. The principles apply whether you're designing in any tool or working directly with developers.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-question">Is this for beginners or experienced designers?</summary>
+          <div class="faq-answer">
+            <p>The library is designed to be valuable at any stage of your career. If you care about craft, you'll find something here—whether you're just starting out or have years of experience.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-question">What about regional pricing?</summary>
+          <div class="faq-answer">
+            <p>When visiting from an eligible country, regional pricing is applied automatically. This ensures the library is accessible to designers around the world.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-question">Why is the founding member price lower?</summary>
+          <div class="faq-answer">
+            <p>Early supporters get lifetime access at a reduced price as a thank you for believing in the project. The price will increase to $249 once the library officially opens.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="final-cta">
+    <div class="container">
+      <h2 class="cta-title">Ready to craft with care?</h2>
+      <p class="cta-subtitle">Join a community of designers, engineers, and founders committed to creating exceptional software.</p>
+      <a href="#pricing" class="btn btn-primary btn-large">Become a Founding Member</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="logo-text">Interface Craft</span>
+          <p class="footer-tagline">Designing with uncommon care.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#collections">Collections</a>
+          <a href="#about">About</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#faq">FAQ</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Interface Craft. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
